@@ -1,0 +1,32 @@
+:root {
+  --primary-green: #0f4415;
+  --cream: #f1efc8;
+  --white: #ffffff;
+  --text-dark: #0f1b14;
+  --text-muted: #4a5d4d;
+  --border-light: #dfe8d8;
+  --shadow-soft: 0 10px 25px rgba(15, 68, 21, 0.08);
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  color: var(--text-dark);
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.app-content {
+  flex: 1;
+  padding: 2rem 1rem;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-soft);
+}
+
